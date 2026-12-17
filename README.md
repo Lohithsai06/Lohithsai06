@@ -38,7 +38,8 @@
 
     </td>
     <td width="42%" align="center" valign="middle">
-      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTQ3NXg3MGplcWJ2MzlleDNnem5zb3hhcG52cnIwbjltdGlidnhvZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Animated developer coding at a computer" />
+      <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3lyaWVjeWZtN25yM2NqN2MwamVwYW9mMDAzdnJ1cW9xc2M3bjZ5MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif" width="48%" alt="Original animated developer character" />
+      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTQ3NXg3MGplcWJ2MzlleDNnem5zb3hhcG52cnIwbjltdGlidnhvZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="48%" alt="Animated developer coding at a computer" />
     </td>
   </tr>
 </table>
@@ -53,32 +54,34 @@
 
 **Frontend**
 <br/>
-<img src="https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-0B1220?style=for-the-badge&logo=next.js&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-0B1220?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,tailwind&theme=dark" alt="React, Next.js, JavaScript, TypeScript and Tailwind CSS" />
 
 **Backend & Databases**
 <br/>
-<img src="https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge&logo=node.js&logoColor=339933" />
-<img src="https://img.shields.io/badge/Express.js-0B1220?style=for-the-badge&logo=express&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=009688" />
-<img src="https://img.shields.io/badge/MongoDB-0B1220?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-<img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/MySQL-0B1220?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-<img src="https://img.shields.io/badge/Firebase-0B1220?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb,postgres,mysql,firebase&theme=dark" alt="Node.js, Express, Python, FastAPI, MongoDB, PostgreSQL, MySQL and Firebase" />
 
 **Mobile, Tools & Platforms**
 <br/>
-<img src="https://img.shields.io/badge/Flutter-0B1220?style=for-the-badge&logo=flutter&logoColor=02569B" />
-<img src="https://img.shields.io/badge/Dart-0B1220?style=for-the-badge&logo=dart&logoColor=0175C2" />
-<img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Vercel-0B1220?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/Netlify-0B1220?style=for-the-badge&logo=netlify&logoColor=00C7B7" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,git,github,vercel,netlify&theme=dark" alt="Flutter, Dart, Git, GitHub, Vercel and Netlify" />
 
+</div>
+
+<div align="center">
+  <img src="https://i.imgur.com/dBaSKWF.gif" width="100%" height="18" alt="Animated divider" />
+</div>
+
+<div align="center">
+  <img src="https://i.imgur.com/dBaSKWF.gif" width="100%" height="18" alt="Animated divider" />
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lohithsai06&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <br/>
+  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Lohithsai06&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <br/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lohithsai06&bg_color=0d1117&color=22d3ee&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 </div>
 
 <div align="center">
@@ -101,38 +104,6 @@
     <img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
   </a>
 </p>
-
-<div align="center">
-  <img src="https://i.imgur.com/dBaSKWF.gif" width="100%" height="18" alt="Animated divider" />
-</div>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Lohithsai06&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lohithsai06&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
-  <br/>
-  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Lohithsai06&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-  <br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lohithsai06&bg_color=0d1117&color=22d3ee&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</div>
-
-<div align="center">
-  <img src="https://i.imgur.com/dBaSKWF.gif" width="100%" height="18" alt="Animated divider" />
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Lohithsai06&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub profile trophies" />
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <!-- To activate: add the GitHub Actions workflow that generates the snake SVG in the output branch. -->
-  <img src="https://raw.githubusercontent.com/Lohithsai06/Lohithsai06/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation; requires the contribution workflow" />
-</div>
 
 <div align="center">
   <img src="https://i.imgur.com/dBaSKWF.gif" width="100%" height="18" alt="Animated divider" />
