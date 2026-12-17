@@ -8,7 +8,13 @@
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Hey+There!+I'm+Lohith+Sai+%F0%9F%91%8B;Full-Stack+Developer;Flutter+App+Developer;Building+Digital+Experiences" alt="Animated typing introduction" />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Hey+There!+I'm+Lohith+Sai+%F0%9F%91%8B;Full-Stack+Developer;Flutter+App+Developer;Building+Digital+Experiences" alt="Animated typing introduction" />
 </a>
+
+<div align="center">
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3lyaWVjeWZtN25yM2NqN2MwamVwYW9mMDAzdnJ1cW9xc2M3bjZ5MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif" width="170" alt="Animated developer character" />
+</div>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Lohithsai06&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
@@ -38,8 +44,7 @@
 
     </td>
     <td width="42%" align="center" valign="middle">
-      <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3lyaWVjeWZtN25yM2NqN2MwamVwYW9mMDAzdnJ1cW9xc2M3bjZ5MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif" width="48%" alt="Original animated developer character" />
-      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTQ3NXg3MGplcWJ2MzlleDNnem5zb3hhcG52cnIwbjltdGlidnhvZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="48%" alt="Animated developer coding at a computer" />
+      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNTQ3NXg3MGplcWJ2MzlleDNnem5zb3hhcG52cnIwbjltdGlidnhvZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="90%" alt="Animated developer coding at a computer" />
     </td>
   </tr>
 </table>
