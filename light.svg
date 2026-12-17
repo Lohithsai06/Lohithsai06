@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="title desc">
+<title id="title">Lohith Sai — Developer Profile</title>
+<desc id="desc">Light terminal-inspired profile for a full-stack and Flutter developer, with professional focus and selected projects.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".58" stop-color="#f4f8ff"/><stop offset="1" stop-color="#eef6ff"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#94a3b8" stroke-opacity=".13"/></pattern>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+    .muted{fill:#64748b}.white{fill:#0f172a}.cyan{fill:#0369a1}.violet{fill:#6d28d9}.green{fill:#047857}
+    .small{font-size:12px;letter-spacing:1.4px}.label{font-size:11px;letter-spacing:1.8px;fill:#64748b}
+    .value{font-size:16px;fill:#0f172a}.line{stroke:#cbd5e1}
+  </style>
+</defs>
+<rect x="8" y="8" width="1164" height="594" rx="25" fill="url(#bg)"/>
+<rect x="8" y="8" width="1164" height="594" rx="25" fill="url(#grid)"/>
+<rect x="8" y="8" width="1164" height="594" rx="25" fill="none" stroke="url(#edge)" stroke-width="2"/>
+<rect x="9" y="9" width="1162" height="44" rx="23" fill="#eaf0fa"/>
+<path d="M9 53H1171" stroke="#cbd5e1"/>
+<circle cx="34" cy="30" r="6" fill="#fb7185"/><circle cx="56" cy="30" r="6" fill="#fbbf24"/><circle cx="78" cy="30" r="6" fill="#34d399"/>
+<text x="105" y="34" class="mono muted" font-size="13">lohith@profile:~</text>
+<text x="1090" y="34" class="mono green" font-size="11" text-anchor="end">● ONLINE</text>
+<rect x="34" y="76" width="398" height="492" rx="18" fill="#ffffff" fill-opacity=".78" stroke="#cbd5e1"/>
+<text x="58" y="108" class="mono cyan small">01 / VISUAL.MAP</text>
+<text x="408" y="108" class="mono muted" font-size="10" text-anchor="end">IDENTITY MODULE</text>
+<rect x="57" y="126" width="352" height="294" rx="12" fill="#f1f7ff" stroke="#bfdbfe"/>
+<path d="M72 155H394M72 183H394M72 211H394M72 239H394M72 267H394M72 295H394M72 323H394M72 351H394M72 379H394" stroke="#93c5fd" stroke-opacity=".35"/>
+<path d="M92 140V402M120 140V402M148 140V402M176 140V402M204 140V402M232 140V402M260 140V402M288 140V402M316 140V402M344 140V402M372 140V402" stroke="#93c5fd" stroke-opacity=".28"/>
+<g fill="#0284c7" opacity=".8"><circle cx="116" cy="183" r="2"/><circle cx="144" cy="211" r="2"/><circle cx="172" cy="155" r="2"/><circle cx="200" cy="239" r="2"/><circle cx="228" cy="183" r="2"/><circle cx="256" cy="295" r="2"/><circle cx="284" cy="211" r="2"/><circle cx="312" cy="323" r="2"/><circle cx="340" cy="267" r="2"/><circle cx="368" cy="351" r="2"/></g>
+<g fill="#7c3aed" opacity=".8"><circle cx="102" cy="351" r="2"/><circle cx="158" cy="323" r="2"/><circle cx="214" cy="379" r="2"/><circle cx="270" cy="155" r="2"/><circle cx="326" cy="183" r="2"/><circle cx="382" cy="239" r="2"/></g>
+<path d="M92 360 C132 300 151 330 190 260 S260 245 294 190 S355 180 380 150" fill="none" stroke="url(#glow)" stroke-width="2" stroke-dasharray="5 7"><animate attributeName="stroke-dashoffset" values="0;-48" dur="5s" repeatCount="indefinite"/></path>
+<circle cx="238" cy="264" r="49" fill="#ffffff" stroke="#0284c7" stroke-opacity=".7"/>
+<circle cx="238" cy="264" r="39" fill="none" stroke="#7c3aed" stroke-opacity=".8" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 238 264" to="360 238 264" dur="24s" repeatCount="indefinite"/></circle>
+<text x="238" y="259" text-anchor="middle" class="mono cyan" font-size="12">BUILD</text><text x="238" y="277" text-anchor="middle" class="mono white" font-size="12">/ SHIP</text>
+<rect x="57" y="438" width="352" height="104" rx="12" fill="#f8fbff" stroke="#cbd5e1"/>
+<text x="76" y="466" class="mono green" font-size="12">$ whoami</text>
+<text x="76" y="492" class="mono white" font-size="16">Full-Stack Developer</text>
+<text x="76" y="516" class="mono muted" font-size="13">Flutter · Web · Practical tools</text>
+<rect x="456" y="76" width="690" height="492" rx="18" fill="#ffffff" fill-opacity=".82" stroke="#cbd5e1"/>
+<text x="486" y="108" class="mono cyan small">02 / SYSTEM.INFO</text><text x="1116" y="108" class="mono muted" font-size="10" text-anchor="end">PROFILE.SYS</text>
+<text x="486" y="164" class="mono white" font-size="43" font-weight="700">Lohith Sai</text>
+<text x="488" y="194" class="mono violet" font-size="17">Full-Stack Developer  ·  Flutter Developer</text>
+<text x="488" y="229" class="mono muted" font-size="13">$ ./profile.sh --overview</text>
+<path d="M486 246H1116" class="line"/>
+<g class="mono">
+<text x="488" y="278" class="label">FOCUS</text><text x="640" y="278" class="value">Web &amp; mobile applications</text>
+<text x="488" y="316" class="label">FRONTEND</text><text x="640" y="316" class="value">React · Next.js · JavaScript · TypeScript</text>
+<text x="488" y="354" class="label">BACKEND</text><text x="640" y="354" class="value">Node.js · Express · Python · FastAPI</text>
+<text x="488" y="392" class="label">DATA</text><text x="640" y="392" class="value">MongoDB · PostgreSQL · MySQL · Firebase</text>
+<text x="488" y="430" class="label">MOBILE</text><text x="640" y="430" class="value">Flutter · Dart</text>
+</g>
+<path d="M486 450H1116" class="line"/>
+<text x="488" y="478" class="mono label">SELECTED WORK</text>
+<text x="488" y="504" class="mono white" font-size="14">Offline LAN Call</text><text x="690" y="504" class="mono muted" font-size="12">Offline communication project</text>
+<text x="488" y="528" class="mono white" font-size="14">AlgoViz</text><text x="690" y="528" class="mono muted" font-size="12">Algorithm visualizer</text>
+<text x="1116" y="556" class="mono cyan" font-size="11" text-anchor="end">BUILD. LEARN. IMPROVE. REPEAT.</text>
+</svg>
